@@ -1,0 +1,52 @@
+body {
+  background-color: rgb(215, 164, 164);
+  color: black;
+}
+.head {
+  color: blue;
+}
+#bglime {
+  background-color: aqua;
+  
+}
+
+ h2.head {
+    color: red;
+}
+p{
+    color: white;
+}
+p#para{
+    color: green;
+}
+p#para span{
+    color: black;
+    font-size: 20px;
+}
+ul li{
+    color: white;
+}
+ul li a{
+    background-color: yellow;
+    color: blue;
+    cursor: pointer;
+
+}
+ul li span{
+    background-color: rgb(64, 87, 215);
+    color: blue;
+    cursor: pointer;
+
+}
+
+ol li{
+    color: black;
+}
+
+ol li:nth-child(2) {
+    color: blue;
+}
+
+ol li:nth-child(3) {
+    color: red;
+}
